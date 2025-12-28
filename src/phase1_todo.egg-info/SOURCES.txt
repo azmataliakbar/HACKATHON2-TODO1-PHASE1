@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/phase1_todo.egg-info/PKG-INFO
+src/phase1_todo.egg-info/SOURCES.txt
+src/phase1_todo.egg-info/dependency_links.txt
+src/phase1_todo.egg-info/entry_points.txt
+src/phase1_todo.egg-info/top_level.txt

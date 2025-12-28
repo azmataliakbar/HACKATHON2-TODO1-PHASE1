@@ -1,0 +1,26 @@
+[project]
+name = "phase1-todo"
+version = "0.1.0"
+description = "A simple console-based todo application"
+authors = [{name = "Todo App Developer", email = "developer@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11.9"
+dependencies = []
+
+[project.scripts]
+todo-app = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "black"
+]
